@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zkms-prototype"
+version = "0.1.0"
+description = "Zero-Knowledge Message Service Prototype"
+authors = [{name = "n0tserp", email = "n0tserp@example.com"}]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "Flask>=3.0",
+    "pysnark>=0.1.4",
+    "pycryptodome>=3.20"
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "black", "flake8"]
